@@ -1,1 +1,2 @@
 # schetsen
+![schets](https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-12%20om%2001.47.01.png)
