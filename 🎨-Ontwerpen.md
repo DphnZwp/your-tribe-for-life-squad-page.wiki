@@ -16,7 +16,8 @@ Na de analyse fase zijn we begonnen met het schetsen van ons idee. Het doel is o
 
 ![afstandsbediening](https://user-images.githubusercontent.com/69635977/189752020-29b1614e-06c3-441d-988d-605228ea0f6a.png)
 
-## Eind ontwerp
+## Gekozen schets
+![IMG-1655](https://user-images.githubusercontent.com/69635977/189753140-626e35b3-9a36-4084-ba96-22883ea8ec66.jpg)
 
 ## Data model
 
