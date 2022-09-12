@@ -34,4 +34,4 @@ Emona:
     - 👨‍🦯 A11Y Checklist #5 
     - 🚀 Create a Performance Rapport #4 
 
-[🎨 Ontwerpen]()
+[🎨 Ontwerpen](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%F0%9F%8E%A8-Ontwerpen)
