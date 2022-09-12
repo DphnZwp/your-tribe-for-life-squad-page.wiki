@@ -11,6 +11,7 @@ Na de analyse fase zijn we begonnen met het schetsen van ons idee. Het doel is o
 
 ## Eind ontwerp
 
+## Data model
 
 
 [🔨 Bouwen](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%F0%9F%94%A8-Bouwen)
