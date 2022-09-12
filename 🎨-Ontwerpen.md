@@ -20,6 +20,6 @@ Na de analyse fase zijn we begonnen met het schetsen van ons idee. Het doel is o
 ![IMG-1655](https://user-images.githubusercontent.com/69635977/189753140-626e35b3-9a36-4084-ba96-22883ea8ec66.jpg)
 
 ## Data model
-
+Hiervan moet nog een foto gemaakt worden
 
 [🔨 Bouwen](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%F0%9F%94%A8-Bouwen)
