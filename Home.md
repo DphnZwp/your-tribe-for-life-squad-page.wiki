@@ -4,8 +4,8 @@ Welkom bij de Your-Tribe-for-Life: Squad-Page wiki!
 * [👀 Analyseren]()
 * [🎨 Ontwerpen]()
 * [🔨 Bouwen]()
-* [✨ Intergreren]()
-* [🌐 Testen]()
+* [🌐 Intergreren]()
+* [✨ Testen]()
 
 
 
