@@ -1,4 +1,4 @@
-### leervragen:
+## leervragen:
 Matthijs:
 1. Hoe kan ik ...
 2. Hoe kan ik ...
@@ -16,7 +16,7 @@ Emona:
 
 
 ## user stories 
-- **Als Developer wil ik , zodat **
+- Als Developer wil ik , zodat
 - Als gebruiker wil ik ..., zodat 
 - Als gebruiker wil ik ..., zodat 
 - Als gebruiker wil ik .., zodat 
@@ -34,4 +34,4 @@ Emona:
     - 👨‍🦯 A11Y Checklist #5 
     - 🚀 Create a Performance Rapport #4 
 
-[🎨 Ontwerpen](https://github.com/M4TThys123/SPRINT-12-Proof-of-Concept/wiki/%F0%9F%8E%A8-Ontwerpen)
+[🎨 Ontwerpen]()
