@@ -23,7 +23,6 @@ Emona:
 
 - **Must have**, functionaliteiten die absoluut essentieel zijn
     -  🌐 Deploy on Prismic #7 
-    -  📄 Add a Debrief #6  
     -  ✉️ Create a Readme #3  
     -  📚 Create a Wiki #1 
     -  🏛️ Projcet Board #2  
