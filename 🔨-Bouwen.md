@@ -3,6 +3,7 @@
 * Werken in feature branches. Bijvoorbeeld Feature/Navigation.
 * Code reviewen voordat de branche wordt gemerged.
 * Goeie commit messages (gebruik hierbij ook gitmoji: https://gitmoji.dev/). 
+* Bij het het oplossen van een issue deze verwijzen in de commit message.
 
 ### HTML
 * Semantische HTML opstelling.
