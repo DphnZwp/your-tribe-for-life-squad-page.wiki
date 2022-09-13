@@ -1,9 +1,9 @@
-Bouwfase
+# Bouwfase
 ## Coding conventies
 ### GIT
 * Werken in feature branches. Bijvoorbeeld Feature/Navigation.
 * Code reviewen voordat de branche wordt gemerged.
-* Goeie commit messages (gebruik hierbij ook gitmoji: https://gitmoji.dev/).
+* Goeie commit messages (gebruik hierbij ook gitmoji: https://gitmoji.dev/). 
 
 ### HTML
 * Semantische HTML opstelling.
