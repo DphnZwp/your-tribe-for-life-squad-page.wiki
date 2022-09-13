@@ -4,7 +4,7 @@ Welkom bij de Your-Tribe-for-Life: Squad-Page wiki!
 * [👀 Analyseren](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%F0%9F%91%80-Analyseren)
 * [🎨 Ontwerpen](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%F0%9F%8E%A8-Ontwerpen)
 * [🔨 Bouwen](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%F0%9F%94%A8-Bouwen)
-* [⚙️ Intergreren](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%E2%9A%99%EF%B8%8F-Integreren)
+* [⚙️ Integreren](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%E2%9A%99%EF%B8%8F-Integreren)
 * [✨ Testen](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%E2%9C%A8-Testen)
 
 🧭 Navigeer door deze repository heen.
