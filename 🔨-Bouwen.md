@@ -1,4 +1,3 @@
-# Bouwfase
 ## Coding conventies
 ### GIT
 * Werken in feature branches. Bijvoorbeeld Feature/Navigation.
