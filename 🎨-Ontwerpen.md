@@ -1,7 +1,8 @@
 Na de analyse fase zijn we begonnen met het schetsen van ons idee. Het doel is om snel een ontwerp te maken zodat we snel kunnen coderen.
 
 ## Schetsen
-![schetsen](https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-12%20om%2001.47.01.png)
+![schets emona](https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-12%20om%2001.47.01.png)
+![schets emona](https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-13%20om%2009.58.43.png)
 
 ![Schets Daphne](https://user-images.githubusercontent.com/69635977/189752560-e3424671-484c-44c3-a2e7-00cb7876b915.jpg)
 
