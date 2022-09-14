@@ -1,11 +1,22 @@
 Na de analyse fase zijn we begonnen met het schetsen van ons idee. Het doel is om snel een ontwerp te maken zodat we snel kunnen coderen.
 
 ## Schetsen
-![schets emona](https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-13%20om%2010.03.23.png)
-![schets emona](https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-12%20om%2001.47.01.png)
-![schets emona](https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-13%20om%2009.58.43.png)
+We zijn begonnen met het bedenken van verschillende ontwerpen.
 
-![Schets Daphne](https://user-images.githubusercontent.com/69635977/189752560-e3424671-484c-44c3-a2e7-00cb7876b915.jpg)
+### Emona's schetsen
+<img width="600" alt="Schermafbeelding 2022-09-14 om 11 20 38" src="https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-13%20om%2010.03.23.png">
+
+### Daphne's schetsen
+<img width="600" alt="Schermafbeelding 2022-09-14 om 11 20 38" src="https://user-images.githubusercontent.com/69635977/189752560-e3424671-484c-44c3-a2e7-00cb7876b915.jpg">
+
+### Eind ontwerpen
+Uiteindelijk hebben Emona en Daphne elkaars ideeen besproken en een samengevoegd idee gaan bedenken. Verschillende lay-outs uitgeprobeerd. 
+
+<img width="500" alt="Schermafbeelding 2022-09-14 om 11 20 38" src="https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-12%20om%2001.47.01.png">
+
+### Eind ontwerp
+Het idee van een tv in de klaslokaal. Waarin het visitekaartje in wordt vertoond.
+<img width="500" alt="Schermafbeelding 2022-09-14 om 11 20 38" src="https://github.com/DphnZwp/your-tribe-for-life-squad-page/blob/main/wiki/Schermafbeelding%202022-09-13%20om%2009.58.43.png">
 
 ## Illustraties
 ### Oude illustraties van Daphne
@@ -23,5 +34,7 @@ Na de analyse fase zijn we begonnen met het schetsen van ons idee. Het doel is o
 
 ## Data model
 Hiervan moet nog een foto gemaakt worden
+<img width="1325" alt="Schermafbeelding 2022-09-14 om 11 20 38" src="https://user-images.githubusercontent.com/90447045/190115262-a6f74619-06a5-43c9-bf9e-32d63d5c1893.png">
+
 
 [🔨 Bouwen](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%F0%9F%94%A8-Bouwen)
