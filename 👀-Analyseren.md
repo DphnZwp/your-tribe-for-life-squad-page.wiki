@@ -1,3 +1,12 @@
+
+
+<img width="550" alt="Schermafbeelding 2022-09-14 om 10 16 26" src="https://user-images.githubusercontent.com/90447045/190100187-c31df83f-02b5-48d8-a08e-26802accebaf.png">
+
+<img width="500" alt="Schermafbeelding 2022-09-14 om 10 21 46" src="https://user-images.githubusercontent.com/90447045/190101157-0f4f5f81-9444-4d61-8d5e-e469134c3d21.png">
+<img width="332" alt="Schermafbeelding 2022-09-14 om 10 21 57" src="https://user-images.githubusercontent.com/90447045/190101167-d2e9d3e7-ab63-4766-8b13-75538f7adba5.png">
+
+
+
 ## leervragen:
 Matthijs:
 1. Hoe kan ik ...
