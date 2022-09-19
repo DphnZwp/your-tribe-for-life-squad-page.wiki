@@ -21,20 +21,18 @@
 
 ## Blocks, Elements and Modifiers (BEM)
 ### Block
-Standalone entity that is meaningful on its own.
-Examples
+Standalone entity that is meaningful on its own. Voorbeeld:
 
 `header`, `container`, `menu`, `checkbox`, `input`
 
 ### Element
 
-A part of a block that has no standalone meaning and is semantically tied to its block.
+A part of a block that has no standalone meaning and is semantically tied to its block. Voorbeeld:
 
 `menu item`, `list item`, `checkbox caption`, `header title`
 
 ### Modifier
-A flag on a block or element. Use them to change appearance or behavior.
-Examples
+A flag on a block or element. Use them to change appearance or behavior. Voorbeeld:
 
 `disabled`, `highlighted`, `checked`, `fixed`, `size big`, `color yellow`
 
