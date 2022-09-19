@@ -21,16 +21,16 @@
 
 ## Blocks, Elements and Modifiers (BEM)
 ### Block
-Standalone entity that is meaningful on its own. 
-Voorbeeld:`header`, `container`, `menu`, `checkbox`, `input`
+Standalone entity that is meaningful on its own. <br>
+**Voorbeeld**:`header`, `container`, `menu`, `checkbox`, `input`
 
 ### Element
 
-A part of a block that has no standalone meaning and is semantically tied to its block. 
-Voorbeeld:`menu item`, `list item`, `checkbox caption`, `header title`
+A part of a block that has no standalone meaning and is semantically tied to its block.  <br>
+**Voorbeeld**:`menu item`, `list item`, `checkbox caption`, `header title`
 
 ### Modifier
-A flag on a block or element. Use them to change appearance or behavior.
-Voorbeeld:`disabled`, `highlighted`, `checked`, `fixed`, `size big`, `color yellow`
+A flag on a block or element. Use them to change appearance or behavior. <br>
+**Voorbeeld**:`disabled`, `highlighted`, `checked`, `fixed`, `size big`, `color yellow`
 
 [⚙️ Intergreren](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%E2%9A%99%EF%B8%8F-Integreren)
