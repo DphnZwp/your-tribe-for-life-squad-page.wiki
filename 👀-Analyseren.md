@@ -7,31 +7,6 @@
 
 <img width="1157" alt="Schermafbeelding 2022-09-15 om 18 06 49" src="https://user-images.githubusercontent.com/90447045/190453384-d638bd62-59a6-4b73-99d3-1711dc96d4ad.png">
 
-
-
-## leervragen:
-Matthijs:
-1. Hoe kan ik ...
-2. Hoe kan ik ...
-3. Hoe kan ik ...
-
-Daphne:
-1. Hoe kan ik ...
-2. Hoe kan ik ...
-3. Hoe kan ik ...
-
-Emona:
-1. Hoe kan ik ...
-2. Hoe kan ik ...
-3. Hoe kan ik ...
-
-
-## user stories 
-- Als Developer wil ik , zodat
-- Als gebruiker wil ik ..., zodat 
-- Als gebruiker wil ik ..., zodat 
-- Als gebruiker wil ik .., zodat 
-
 - **Must have**, functionaliteiten die absoluut essentieel zijn
     -  🌐 Deploy on Prismic #7 
     -  ✉️ Create a Readme #3  
