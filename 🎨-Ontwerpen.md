@@ -29,6 +29,8 @@ Het idee van een tv in de klaslokaal. Waarin het visitekaartje in wordt vertoond
 
 ![afstandsbediening](https://user-images.githubusercontent.com/69635977/189752020-29b1614e-06c3-441d-988d-605228ea0f6a.png)
 
+![Schermafbeelding 2022-09-26 094400](https://user-images.githubusercontent.com/69635977/192221738-286498d5-6e28-4a11-b2fb-a26bdba601eb.png)
+
 ## Gekozen schets
 ![IMG-1655](https://user-images.githubusercontent.com/69635977/189753140-626e35b3-9a36-4084-ba96-22883ea8ec66.jpg)
 
