@@ -50,7 +50,6 @@ Het idee van een tv in de klaslokaal. Waarin het visitekaartje in wordt vertoond
 ![IMG-1655](https://user-images.githubusercontent.com/69635977/189753140-626e35b3-9a36-4084-ba96-22883ea8ec66.jpg)
 
 ## Data model
-Hiervan moet nog een foto gemaakt worden
 <img width="1325" alt="Schermafbeelding 2022-09-14 om 11 20 38" src="https://user-images.githubusercontent.com/90447045/190115262-a6f74619-06a5-43c9-bf9e-32d63d5c1893.png">
 
 
