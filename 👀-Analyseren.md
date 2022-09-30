@@ -19,6 +19,9 @@
     - 👨‍🦯 A11Y Checklist #5 
     - 🚀 Create a Performance Rapport #4 
 
-
+## Leerdoelen
+### Daphne
+- Hoe kan ik beter worden in tijdverdeling en het plannen van mijn taken.
+- Hoe kan ik beter worden in Sveltekit en Prismic
 
 [🎨 Ontwerpen](https://github.com/DphnZwp/your-tribe-for-life-squad-page/wiki/%F0%9F%8E%A8-Ontwerpen)
